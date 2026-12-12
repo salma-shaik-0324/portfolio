@@ -1,0 +1,449 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shaik Salma's personal developer portfolio">
+  <title>Shaik Salma | Portfolio</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Profile image styling -->
+  <style>
+    .portrait img,
+    .profile-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .portrait {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .profile-frame {
+      overflow: hidden;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="ambient ambient-left"></div>
+<div class="ambient ambient-right"></div>
+
+<main class="site-shell">
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <a class="brand" href="#home">
+      <span class="brand-avatar">SS</span>
+      <span>Shaik Salma</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <i class="bi bi-list"></i>
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certificates</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-resume" href="#resume">Resume</a>
+    </nav>
+
+    <a class="top-send" href="#contact">Let's Talk</a>
+  </header>
+
+  <!-- 1. HOME -->
+  <section class="hero section-anchor" id="home">
+
+    <div class="hero-copy">
+      <p class="eyebrow">
+        <span class="status-dot"></span>
+        AVAILABLE FOR OPPORTUNITIES
+      </p>
+
+      <h1>Hello, I'm <span>Shaik Salma</span></h1>
+
+      <h2>Java Developer <b>·</b> Software Developer</h2>
+
+      <p class="hero-description">
+        Computer Science and Engineering graduate passionate about building useful
+        software applications, solving problems, and learning modern technologies.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button button-primary" href="#projects">
+          Explore Projects <i class="bi bi-arrow-up-right"></i>
+        </a>
+
+        <a class="button button-ghost" href="#contact">Contact Me</a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/" target="_blank" aria-label="GitHub">
+          <i class="bi bi-github"></i>
+        </a>
+
+        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+          <i class="bi bi-linkedin"></i>
+        </a>
+
+        <a href="mailto:your-email@gmail.com" aria-label="Email">
+          <i class="bi bi-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- PROFILE PHOTO -->
+    <div class="hero-visual">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+
+      <div class="profile-frame">
+        <img src="assets\salma (2).jpeg" alt="Shaik Salma profile photo">
+      </div>
+
+      <div class="floating-tag tag-java">
+        <i class="bi bi-cup-hot"></i> Java
+      </div>
+
+      <div class="floating-tag tag-code">
+        <i class="bi bi-code-slash"></i> Developer
+      </div>
+    </div>
+
+  </section>
+
+  <!-- 2. ABOUT -->
+  <section class="content-section section-anchor" id="about">
+    <div class="section-heading">
+      <p class="eyebrow">A LITTLE INTRODUCTION</p>
+      <h2>About <span>Me</span></h2>
+      <p>Who I am and what I want to build.</p>
+    </div>
+
+    <div class="about-panel">
+      <div class="about-mark">
+        <i class="bi bi-person-workspace"></i>
+      </div>
+
+      <div>
+        <h3>Computer Science Graduate & Aspiring Developer</h3>
+
+        <p>
+          I am a B.Tech Computer Science and Engineering graduate from KL University.
+          I have a foundation in Java, Python, Spring Boot, MySQL and web development.
+          I enjoy creating practical applications, understanding how systems work,
+          and improving my technical skills through hands-on projects.
+        </p>
+
+        <p class="objective">
+          <strong>Career objective:</strong>
+          To begin my career in a software development role where I can contribute
+          to real-world projects, learn from a team, and grow as a developer.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PROJECTS -->
+  <section class="content-section section-anchor" id="projects">
+    <div class="section-heading">
+      <p class="eyebrow">WHAT I'VE BUILT</p>
+      <h2>Featured <span>Projects</span></h2>
+      <p>A selection of academic and practical development work.</p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project-card project-dark">
+        <div class="project-top">
+          <span class="project-icon"><i class="bi bi-building"></i></span>
+          <span class="project-type">JAVA APPLICATION</span>
+          <span class="project-dots">•••</span>
+        </div>
+
+        <h3>Hostel Room Allotment System</h3>
+        <p>Manages student registration, room records, four-bed allotments, checkout and occupancy reports.</p>
+
+        <div class="tag-list">
+          <span>Java</span><span>OOP</span><span>File Handling</span>
+        </div>
+
+        <a href="https://github.com/" target="_blank" class="card-link">
+          View project <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </article>
+
+      <article class="project-card project-photo">
+        <div class="project-top">
+          <span class="project-icon"><i class="bi bi-envelope-check"></i></span>
+          <span class="project-type">MACHINE LEARNING</span>
+          <span class="project-dots">•••</span>
+        </div>
+
+        <h3>Email Phishing Detection</h3>
+        <p>Classifies emails as safe, suspicious or malicious by examining content, links and patterns.</p>
+
+        <div class="tag-list">
+          <span>Python</span><span>ML</span><span>NLP</span><span>Flask</span>
+        </div>
+
+        <a href="https://github.com/" target="_blank" class="card-link">
+          View project <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </article>
+
+      <article class="project-card project-light">
+        <div class="project-top">
+          <span class="project-icon"><i class="bi bi-chat-square-text"></i></span>
+          <span class="project-type">WEB APPLICATION</span>
+          <span class="project-dots">•••</span>
+        </div>
+
+        <h3>Student Feedback System</h3>
+        <p>A role-based application for students, teachers, administrators and institutions to manage feedback.</p>
+
+        <div class="tag-list">
+          <span>Java</span><span>Spring Boot</span><span>MySQL</span>
+        </div>
+
+        <a href="https://github.com/" target="_blank" class="card-link">
+          View project <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </article>
+
+      <article class="project-card project-dark">
+        <div class="project-top">
+          <span class="project-icon"><i class="bi bi-shield-lock"></i></span>
+          <span class="project-type">CYBERSECURITY</span>
+          <span class="project-dots">•••</span>
+        </div>
+
+        <h3>Insider Threat Detection</h3>
+        <p>Monitors activity logs and highlights unusual access patterns using a cloud honeypot approach.</p>
+
+        <div class="tag-list">
+          <span>AWS</span><span>Security</span><span>Logs</span>
+        </div>
+
+        <a href="https://github.com/" target="_blank" class="card-link">
+          View project <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </article>
+
+    </div>
+
+    <p class="small-note">Replace the sample GitHub links with your actual repository links.</p>
+  </section>
+
+  <!-- 4. SKILLS -->
+  <section class="content-section section-anchor" id="skills">
+    <div class="section-heading">
+      <p class="eyebrow">TOOLS I WORK WITH</p>
+      <h2>Technical <span>Skills</span></h2>
+      <p>Technologies and concepts I have learned and practiced.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-item"><div class="skill-logo java">☕</div><strong>Java</strong><small>Programming</small></div>
+      <div class="skill-item"><div class="skill-logo python">Py</div><strong>Python</strong><small>Programming</small></div>
+      <div class="skill-item"><div class="skill-logo html">5</div><strong>HTML5</strong><small>Frontend</small></div>
+      <div class="skill-item"><div class="skill-logo css">3</div><strong>CSS3</strong><small>Frontend</small></div>
+      <div class="skill-item"><div class="skill-logo js">JS</div><strong>JavaScript</strong><small>Frontend basics</small></div>
+      <div class="skill-item"><div class="skill-logo spring">S</div><strong>Spring Boot</strong><small>Backend</small></div>
+      <div class="skill-item"><div class="skill-logo sql"><i class="bi bi-database"></i></div><strong>MySQL</strong><small>Database</small></div>
+      <div class="skill-item"><div class="skill-logo git"><i class="bi bi-git"></i></div><strong>Git & GitHub</strong><small>Tools</small></div>
+      <div class="skill-item"><div class="skill-logo bootstrap">B</div><strong>Bootstrap</strong><small>UI framework</small></div>
+    </div>
+  </section>
+
+  <!-- 5. EDUCATION -->
+  <section class="content-section section-anchor" id="education">
+    <div class="section-heading">
+      <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+      <h2>Education</h2>
+      <p>My educational background.</p>
+    </div>
+
+    <div class="education-list">
+      <article class="education-row">
+        <div class="education-date">2022 — 2026</div>
+        <div>
+          <h3>B.Tech – Computer Science and Engineering</h3>
+          <p>KL University, Vijayawada</p>
+        </div>
+        <strong>CGPA 8.52</strong>
+      </article>
+
+      <article class="education-row">
+        <div class="education-date">2020 — 2022</div>
+        <div>
+          <h3>Intermediate</h3>
+          <p>Sri Chaitanya Junior College</p>
+        </div>
+        <strong>80.3%</strong>
+      </article>
+
+      <article class="education-row">
+        <div class="education-date">SSC</div>
+        <div>
+          <h3>Secondary School Certificate</h3>
+          <p>St. Antony's English Medium High School</p>
+        </div>
+        <strong>82.5%</strong>
+      </article>
+    </div>
+  </section>
+
+  <!-- 6. CERTIFICATIONS -->
+  <section class="content-section section-anchor" id="certifications">
+    <div class="section-heading">
+      <p class="eyebrow">CONTINUOUS LEARNING</p>
+      <h2>Certifications</h2>
+      <p>Professional learning and credentials.</p>
+    </div>
+
+    <div class="certificate-grid">
+      <article class="certificate-card">
+        <i class="bi bi-award"></i>
+        <div><h3>Wipro TalentNext</h3><p>Technical training</p></div>
+        <span class="certificate-arrow"><i class="bi bi-arrow-up-right"></i></span>
+      </article>
+
+      <article class="certificate-card">
+        <i class="bi bi-stars"></i>
+        <div><h3>Salesforce Certified AI Associate</h3><p>Artificial intelligence</p></div>
+        <span class="certificate-arrow"><i class="bi bi-arrow-up-right"></i></span>
+      </article>
+
+      <article class="certificate-card">
+        <i class="bi bi-shield-check"></i>
+        <div><h3>Red Hat Enterprise Application Development</h3><p>Enterprise application development</p></div>
+        <span class="certificate-arrow"><i class="bi bi-arrow-up-right"></i></span>
+      </article>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT -->
+  <section class="content-section section-anchor" id="contact">
+    <div class="section-heading">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Let's <span>Connect</span></h2>
+      <p>Have an opportunity or want to discuss a project? Send a message.</p>
+    </div>
+
+    <div class="contact-layout">
+
+      <div class="contact-details">
+        <a href="mailto:your-email@gmail.com">
+          <i class="bi bi-envelope"></i>
+          <span><small>Email</small>your-email@gmail.com</span>
+        </a>
+
+        <a href="https://linkedin.com/" target="_blank">
+          <i class="bi bi-linkedin"></i>
+          <span><small>LinkedIn</small>Connect with me</span>
+        </a>
+
+        <a href="https://github.com/" target="_blank">
+          <i class="bi bi-github"></i>
+          <span><small>GitHub</small>Explore my code</span>
+        </a>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label>Name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+
+          <label>Email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+        </div>
+
+        <label>Subject
+          <input type="text" name="subject" placeholder="What is this about?" required>
+        </label>
+
+        <label>Message
+          <textarea name="message" rows="4" placeholder="Write your message..." required></textarea>
+        </label>
+
+        <button class="button button-primary" type="submit">
+          Send Message <i class="bi bi-send"></i>
+        </button>
+
+        <p class="form-hint" id="formHint">
+          This demo opens your email app to send the message.
+        </p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- 8. RESUME -->
+  <section class="resume-section section-anchor" id="resume">
+    <div class="resume-content">
+
+      <div class="resume-symbol">
+        <i class="bi bi-file-earmark-person"></i>
+      </div>
+
+      <div>
+        <p class="eyebrow">TAKE A CLOSER LOOK</p>
+        <h2>Want to know more?</h2>
+        <p>Download my resume for details about my education, skills and projects.</p>
+      </div>
+
+      <a class="button button-primary" href="assets/resume.pdf" download="Shaik_Salma_Resume.pdf">
+        Download Resume <i class="bi bi-download"></i>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a class="brand" href="#home">Shaik Salma<span>.</span></a>
+    <p>Designed & built with HTML, CSS and Bootstrap.</p>
+    <a href="#home" class="back-top" aria-label="Back to top">
+      <i class="bi bi-arrow-up"></i>
+    </a>
+  </footer>
+
+</main>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
+```
